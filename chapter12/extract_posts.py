@@ -18,7 +18,7 @@ class ExtractPosts(MRJob):
             docnum = int(filename[0])
         except:
             docnum = 8
-        if re.match(r"file://blogs\\51.*",filename):
+        if re.match(r"file://blogs/51.*",filename):
             # remove leading and trailing whitespace
             line = line.strip()
             line = line.strip('\t')
