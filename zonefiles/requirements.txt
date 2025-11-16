@@ -1,0 +1,10 @@
+# Zone File Backend - Python Dependencies
+
+# PostgreSQL adapter
+psycopg2-binary>=2.9.9
+
+# Progress bars
+tqdm>=4.66.0
+
+# Environment variables
+python-dotenv>=1.0.0
